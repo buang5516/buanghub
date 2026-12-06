@@ -15,6 +15,7 @@ local games = {
 	[17219742] = 'https://api.luarmor.net/files/v3/loaders/d0ecf9415923932bced55c78dcc85cfe.lua', -- AV
 	[10611639] = 'https://api.luarmor.net/files/v3/loaders/13e4fc9b822bc398db9ecbbd3d09bd8c.lua', -- AA
 	[5292947]  = 'https://api.luarmor.net/files/v3/loaders/fc54289fa1b92a056bf6e9cf5f8bc08a.lua', -- ASTD X
+	[52278791] = 'https://api.luarmor.net/files/v3/loaders/f206909a5badd9263c31ca5dd76ce2c7.lua'
 }
 
 local kaitun = {
